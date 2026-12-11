@@ -17,7 +17,7 @@ creative thinking.
 
 The course is given in person at the [Department for Electrical and Electronic Engineering, Imperial College London](https://www.imperial.ac.uk/electrical-engineering/), and made freely available online (although without the practical classes).
 
-Each week there are a series of topics covered, each with a corresponding page and YouTube video, and a set of exercises available as a Jupyter notebook that can be run locally or via Google Colab. Students at Imperial College can discuss on Teams, and for everyone else there is an open Discord server.
+Each week there are a series of topics covered, each with a corresponding page and YouTube video, and a set of exercises available as a Jupyter notebook that can be run locally or via Google Colab.
 
 Course contents are shown on the navigation pane on the left, or on the ≡ icon at the top left on mobile.
 
@@ -27,7 +27,6 @@ We hope you enjoy the course!
 
 * [YouTube channel](https://www.youtube.com/playlist?list=PL09WqqDbQWHErc8xOyWdKpNEk78Jjk0EL)
 * [Exercises](https://github.com/neuro4ml/exercises)
-* [Discord server](https://discord.gg/5U8SmJARcR)
 
 # Extended reading list
 
